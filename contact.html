@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Blush &amp; Bloom</title>
+  <meta name="description" content="Blush &amp; Bloom is a pastel cosmetics and beauty store demo built for CS-181.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Blush &amp; Bloom</a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+      </nav>
+      <div class="bar-actions">
+        <button id="menu-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section aria-labelledby="contact-title">
+      <h1 id="contact-title">Contact and enquiries</h1>
+      <p>Ask about a product, a shade or an order. All fields are required. This is a demo form, so your message is checked in the browser but not sent anywhere.</p>
+      <form id="enquiry-form" class="panel" novalidate>
+        <p><label for="fullName">Full name</label>
+        <input id="fullName" name="fullName" type="text" autocomplete="name" required></p>
+        <p><label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required></p>
+        <p><label for="topic">Enquiry topic</label>
+        <select id="topic" name="topic" required>
+          <option value="">Choose a topic</option>
+          <option value="Product question">Product question</option>
+          <option value="Shade help">Shade help</option>
+          <option value="Order status">Order status</option>
+          <option value="Feedback">Feedback</option>
+        </select></p>
+        <p><label for="details">Your message</label>
+        <textarea id="details" name="details" rows="5" required></textarea></p>
+        <p><button class="btn" type="submit">Send enquiry</button></p>
+        <div id="form-message" class="msg" role="alert"></div>
+      </form>
+    </section>
+    <section aria-labelledby="delivery-title">
+      <h2 id="delivery-title" class="section-title">Delivery and support</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Demo delivery and support times</caption>
+          <thead><tr><th scope="col">Service</th><th scope="col">Time</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Standard delivery</th><td>3 to 5 working days</td></tr>
+            <tr><th scope="row">Express delivery</th><td>1 to 2 working days</td></tr>
+            <tr><th scope="row">Support replies</th><td>Within 2 working days</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Blush &amp; Bloom. A demo store made by Aleeza Saif (2602997, BSCS-1A) for CS-181.</p>
+    <p>Products, prices and details are made up for this assignment.</p>
+  </footer>
+  <button id="top-btn" class="top-btn" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
