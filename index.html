@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blush &amp; Bloom | Pastel Cosmetics &amp; Beauty Store</title>
+  <meta name="description" content="Blush &amp; Bloom is a pastel cosmetics and beauty store demo built for CS-181.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Blush &amp; Bloom</a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+      <div class="bar-actions">
+        <button id="menu-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">Soft colour for every day</h1>
+        <p class="lede">Blush &amp; Bloom is a small beauty shop for lipsticks, blushes, skincare and tools in gentle pastel shades. Browse the range, read about each product and ask us anything.</p>
+        <p class="actions"><a class="btn" href="products.html">Shop the range</a> <a class="btn btn-quiet" href="#featured">See featured picks</a></p>
+      </div>
+      <div class="hero-art">
+        <img src="images/hero.svg" width="600" height="520" alt="Illustration of a pink lipstick and a blush compact in front of a lavender arch">
+      </div>
+    </section>
+    <section id="welcome" aria-labelledby="welcome-title">
+      <h2 id="welcome-title" class="section-title">Welcome to Blush &amp; Bloom</h2>
+      <p>We keep our shelves small on purpose. Every lipstick, cream and brush is chosen because it is easy to use, pleasant to wear and kind to a busy morning routine.</p>
+      <ul class="check-list">
+        <li>Shades picked to flatter many skin tones</li>
+        <li>Short, honest product notes with size and shade</li>
+        <li>Friendly help by email whenever you are unsure</li>
+      </ul>
+    </section>
+    <section id="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title" class="section-title">Featured picks</h2>
+      <p id="load-status" role="status"></p>
+      <div id="featured-grid" class="product-grid"></div>
+      <p><a href="products.html">Browse the full catalog</a></p>
+    </section>
+    <section id="help" aria-labelledby="help-title">
+      <h2 id="help-title" class="section-title">Not sure what to choose?</h2>
+      <p>Tell us about your skin type or the look you want and we will suggest a few products.</p>
+      <p><a class="btn" href="contact.html">Contact us</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Blush &amp; Bloom. A demo store made by Aleeza Saif (2602997, BSCS-1A) for CS-181.</p>
+    <p>Products, prices and details are made up for this assignment.</p>
+  </footer>
+  <button id="top-btn" class="top-btn" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
