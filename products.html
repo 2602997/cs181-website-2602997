@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Blush &amp; Bloom</title>
+  <meta name="description" content="Blush &amp; Bloom is a pastel cosmetics and beauty store demo built for CS-181.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Blush &amp; Bloom</a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html" aria-current="page">Products</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+      <div class="bar-actions">
+        <button id="menu-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="catalog" aria-labelledby="catalog-title">
+      <h1 id="catalog-title">Product catalog</h1>
+      <p>Search by name or choose a category. Select <strong>Details</strong> on any card to read more.</p>
+      <div class="search-row">
+        <label for="search-box">Search products</label>
+        <input id="search-box" type="search" placeholder="Try &quot;serum&quot; or &quot;pink&quot;" autocomplete="off">
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+      <p id="result-count" role="status"></p>
+      <p id="load-status" role="status"></p>
+      <div id="product-grid" class="product-grid"></div>
+      <p><a id="bag-link" href="#bag">Bag (0)</a></p>
+    </section>
+    <section id="bag" class="panel" aria-labelledby="bag-title">
+      <h2 id="bag-title" class="section-title">Your shopping bag (demo)</h2>
+      <p>This is a front-end demo only. Nothing is bought and no payment details are collected.</p>
+      <ul id="bag-list" class="bag-list"></ul>
+      <p id="bag-total"></p>
+      <button id="bag-clear" class="btn btn-quiet" type="button">Empty bag</button>
+    </section>
+    <dialog id="detail-dialog" aria-labelledby="detail-title">
+      <div class="dialog-head">
+        <h2 id="detail-title"></h2>
+        <button id="detail-close" class="icon-btn" type="button">Close</button>
+      </div>
+      <img id="detail-img" src="images/lipstick.svg" width="240" height="240" alt="">
+      <p id="detail-meta"></p>
+      <p id="detail-desc"></p>
+      <p id="detail-price" class="price"></p>
+      <button id="detail-add" class="btn" type="button">Add to bag</button>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Blush &amp; Bloom. A demo store made by Aleeza Saif (2602997, BSCS-1A) for CS-181.</p>
+    <p>Products, prices and details are made up for this assignment.</p>
+  </footer>
+  <button id="top-btn" class="top-btn" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
