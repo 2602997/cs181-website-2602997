@@ -82,3 +82,80 @@ a:active { color: var(--plum); }
   z-index: 30;
 }
 .skip:focus { left: 0.5rem; top: 0.5rem; }
+/* ===== Header and navigation ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--pale-rose);
+  border-bottom: 1px solid var(--line);
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+}
+.brand {
+  font-family: var(--font-head);
+  font-size: 1.7rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.brand:link, .brand:visited { color: var(--plum); }
+.bar-actions { display: flex; gap: 0.5rem; }
+
+#site-nav { display: none; order: 3; width: 100%; }
+#site-nav.open { display: block; }
+.site-nav > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-nav a {
+  display: block;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.site-nav a:link, .site-nav a:visited { color: var(--plum); }
+.site-nav a:hover { background: var(--blush); }
+.site-nav a:active { background: var(--rose); color: var(--on-rose); }
+.site-nav a[aria-current="page"] { background: var(--lavender); font-weight: 700; }
+
+/* ===== Buttons ===== */
+.btn, .icon-btn, .chip {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.3rem;
+  border: 2px solid var(--rose);
+  background: var(--rose);
+  color: var(--on-rose);
+  font-weight: 700;
+}
+a.btn:link, a.btn:visited { color: var(--on-rose); }
+.btn:hover { background: var(--rose-hover); }
+.btn-quiet { background: transparent; color: var(--plum); }
+a.btn-quiet:link, a.btn-quiet:visited { color: var(--plum); }
+.btn-quiet:hover { background: var(--lavender); }
+.icon-btn, .chip {
+  padding: 0.4rem 0.9rem;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  color: var(--plum);
+}
+.icon-btn:hover, .chip:hover { background: var(--lavender); }
+.chip[aria-pressed="true"] { background: var(--rose); border-color: var(--rose); color: var(--on-rose); }
+
