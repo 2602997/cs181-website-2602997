@@ -1,0 +1,84 @@
+/* ===== Colour palette (CSS variables) ===== */
+:root {
+  --blush: #F7D6DE;
+  --rose: #EBA9BC;
+  --rose-hover: #F6C9D5;
+  --pale-rose: #FDEEF1;
+  --lavender: #E7DEF6;
+  --peach: #FFE4D6;
+  --cream: #FFF8F2;
+  --plum: #4B3452;
+  --on-rose: #3A2441;
+  --surface: #FFFFFF;
+  --line: #EBD3DB;
+  --link: #8C3C65;
+  --link-visited: #6A4C93;
+  --error: #8A2D52;
+  --shadow: 0 6px 18px rgba(139, 86, 110, 0.14);
+  --radius: 16px;
+  --font-head: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Nunito Sans", system-ui, sans-serif;
+}
+
+/* Dark mode: same variable names, deeper plum values */
+body.dark {
+  --blush: #5A3D55;
+  --pale-rose: #352639;
+  --lavender: #3B3050;
+  --peach: #4A3340;
+  --cream: #2B2030;
+  --plum: #FBEFF3;
+  --surface: #382A3F;
+  --line: #5B4663;
+  --link: #F7C6D4;
+  --link-visited: #D9C5F2;
+  --error: #FFB3CB;
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Base styles ===== */
+*, *::before, *::after { box-sizing: border-box; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--plum);
+  background: var(--cream);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+}
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.35rem; }
+
+p { margin: 0 0 1em; max-width: 65ch; }
+img { max-width: 100%; height: auto; display: block; }
+[id] { scroll-margin-top: 5rem; }
+
+a:link { color: var(--link); }
+a:visited { color: var(--link-visited); }
+a:hover { text-decoration-thickness: 3px; }
+a:active { color: var(--plum); }
+
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+  z-index: 30;
+}
+.skip:focus { left: 0.5rem; top: 0.5rem; }
