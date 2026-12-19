@@ -159,3 +159,66 @@ a.btn-quiet:link, a.btn-quiet:visited { color: var(--plum); }
 .icon-btn:hover, .chip:hover { background: var(--lavender); }
 .chip[aria-pressed="true"] { background: var(--rose); border-color: var(--rose); color: var(--on-rose); }
 
+input:focus, select:focus, textarea:focus { border-color: var(--link); }
+.invalid { border-color: var(--error); }
+#enquiry-form { padding: 1.25rem; max-width: 36rem; }
+.msg {
+  padding: 0.8rem 1rem;
+  border-left: 6px solid var(--link-visited);
+  border-radius: 12px;
+  background: var(--lavender);
+}
+.msg:empty { display: none; }
+.msg.error { border-left-color: var(--error); background: var(--blush); }
+.msg ul { margin: 0; padding-left: 1.2rem; }
+.msg p { margin: 0 0 0.4rem; }
+
+/* ===== Tables ===== */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); }
+caption { padding: 0.5rem 0; text-align: left; font-weight: 700; }
+th, td { padding: 0.65rem 0.8rem; border: 1px solid var(--line); text-align: left; }
+thead th { background: var(--lavender); }
+tbody tr:nth-child(even) { background: var(--pale-rose); }
+
+/* ===== Product details dialog and bag ===== */
+dialog {
+  width: min(92vw, 30rem);
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--plum);
+}
+dialog::backdrop { background: rgba(75, 52, 82, 0.45); }
+.dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+dialog img { margin: 0 auto 1rem; border-radius: 12px; }
+.bag-list { padding-left: 1.2rem; }
+.bag-list li { margin-bottom: 0.4rem; }
+.bag-list .icon-btn { margin-left: 0.5rem; padding: 0.1rem 0.6rem; }
+
+/* ===== Footer and back-to-top ===== */
+.site-footer {
+  margin-top: 2rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  background: var(--lavender);
+}
+.site-footer p { margin: 0 auto 0.4rem; }
+#top-btn {
+  display: none;
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--rose);
+  border-radius: 999px;
+  background: var(--rose);
+  color: var(--on-rose);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+#top-btn.show { display: block; }
+a[target="_blank"]::after { content: " (opens in a new tab)"; font-size: 0.85em; }
