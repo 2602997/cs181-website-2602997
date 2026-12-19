@@ -218,3 +218,78 @@ function renderBag() {
   total.textContent = bag.length === 0 ? 'Your bag is empty.' : `Demo total: ${money(sum)}`;
   link.textContent = `Bag (${pieces})`;
 }
+/* ===== Contact form validation ===== */
+function setupForm() {
+  const form = document.querySelector('#enquiry-form');
+  if (form === null) { return; }
+  const message = document.querySelector('#form-message');
+  const fullName = document.querySelector('#fullName');
+  const email = document.querySelector('#email');
+  const topic = document.querySelector('#topic');
+  const details = document.querySelector('#details');
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  form.addEventListener('submit', (event) => {
+    const checks = [
+      [fullName, fullName.value.trim().length >= 2, 'Enter your name (at least 2 characters).'],
+      [email, emailPattern.test(email.value.trim()), 'Enter a valid email address, like name@example.com.'],
+      [topic, topic.value !== '', 'Choose a topic for your enquiry.'],
+      [details, details.value.trim().length >= 10, 'Write a message of at least 10 characters.']
+    ];
+    const problems = [];
+    checks.forEach(([field, isValid, text]) => {
+      field.classList.toggle('invalid', !isValid);
+      field.setAttribute('aria-invalid', String(!isValid));
+      if (!isValid) { problems.push(text); }
+    });
+
+    event.preventDefault(); // there is no server, so we never send the form
+
+    if (problems.length > 0) {
+      const intro = document.createElement('p');
+      intro.textContent = 'Please fix these before sending:';
+      const list = document.createElement('ul');
+      problems.forEach((text) => {
+        const item = document.createElement('li');
+        item.textContent = text;
+        list.append(item);
+      });
+      message.className = 'msg error';
+      message.replaceChildren(intro, list);
+      return;
+    }
+
+    message.className = 'msg';
+    message.textContent = `Thank you, ${fullName.value.trim()}! Your "${topic.value}" enquiry passed all checks. This is a demo form, so nothing was sent.`;
+    form.reset();
+  });
+}
+
+/* ===== Start the page ===== */
+async function init() {
+  setupMenu();
+  setupTheme();
+  setupFooterAndTop();
+  setupForm();
+
+  const featuredGrid = document.querySelector('#featured-grid');
+  const productGrid = document.querySelector('#product-grid');
+  if (featuredGrid === null && productGrid === null) { return; }
+
+  const loaded = await loadProducts();
+  if (loaded === false) { return; }
+
+  if (featuredGrid !== null) {
+    const featured = products.filter((product) => product.featured === true);
+    featuredGrid.replaceChildren(...featured.map((product) => createCard(product, false)));
+  }
+  if (productGrid !== null) {
+    buildFilters();
+    renderGrid();
+    setupDialog();
+    renderBag();
+    document.querySelector('#bag-clear').addEventListener('click', () => { bag = []; renderBag(); });
+  }
+}
+
+init();
