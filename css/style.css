@@ -205,10 +205,11 @@ main section.panel { margin-bottom: 2rem; }
 }
 .card {
   display: flex;
-  
+
   flex-direction: column;
   padding: 1rem;
   background: var(--surface);
+  
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
