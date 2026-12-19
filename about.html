@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Blush &amp; Bloom | Our Story</title>
+  <meta name="description" content="Blush &amp; Bloom is a pastel cosmetics and beauty store demo built for CS-181.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Blush &amp; Bloom</a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+      <div class="bar-actions">
+        <button id="menu-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section aria-labelledby="about-title">
+      <h1 id="about-title">About the store</h1>
+      <p class="lede">Blush &amp; Bloom began as one shelf of favourite shades and a belief that beauty should feel gentle, not complicated.</p>
+      <p>The shop is a demo created for a university web development assignment, so the products and prices are made up. The story below describes the kind of store we imagined building.</p>
+    </section>
+    <section aria-labelledby="approach-title">
+      <h2 id="approach-title" class="section-title">How we choose products</h2>
+      <p>Before anything joins the catalog, it has to pass four simple checks:</p>
+      <ol class="steps">
+        <li>It must be easy to use without a tutorial.</li>
+        <li>The shade range must work across different skin tones.</li>
+        <li>The product description must be clear about size, shade and use.</li>
+        <li>It must earn its place on a small shelf.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="philosophy-title">
+      <h2 id="philosophy-title" class="section-title">Our beauty philosophy</h2>
+      <h3>Colour that stays soft</h3>
+      <p>We love pastel pinks, lilacs and peaches because they brighten a face without hiding it.</p>
+      <h3>Routines that stay short</h3>
+      <p>A good routine should fit into five minutes. Fewer, better products mean less clutter and more time for you.</p>
+      <p>For general information about cosmetics safety, visit the <a href="https://www.fda.gov/cosmetics" target="_blank" rel="noopener noreferrer">FDA cosmetics page</a>.</p>
+    </section>
+    <section aria-labelledby="info-title">
+      <h2 id="info-title" class="section-title">Store information</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Quick facts about Blush &amp; Bloom (demo store)</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Store type</th><td>Online cosmetics and beauty store</td></tr>
+            <tr><th scope="row">Product range</th><td>Lips, cheeks, eyes, skincare, nails, fragrance and tools</td></tr>
+            <tr><th scope="row">Colour style</th><td>Pastel shades only</td></tr>
+            <tr><th scope="row">Customer support</th><td>Email replies within two working days</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Blush &amp; Bloom. A demo store made by Aleeza Saif (2602997, BSCS-1A) for CS-181.</p>
+    <p>Products, prices and details are made up for this assignment.</p>
+  </footer>
+  <button id="top-btn" class="top-btn" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
