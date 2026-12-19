@@ -114,3 +114,107 @@ function createCard(product, withActions) {
   }
   return card;
 }
+
+/* ===== Search and category filter (Array.filter + map) ===== */
+function renderGrid() {
+  const grid = document.querySelector('#product-grid');
+  const count = document.querySelector('#result-count');
+  const visible = products.filter((product) => {
+    const inCategory = activeCategory === 'All' || product.category === activeCategory;
+    const searchable = `${product.name} ${product.category} ${product.tagline} ${product.shade}`.toLowerCase();
+    return inCategory && searchable.includes(searchText);
+  });
+  grid.replaceChildren(...visible.map((product) => createCard(product, true)));
+  count.textContent = visible.length === 0
+    ? 'No products match your search. Try another word or choose All.'
+    : `Showing ${visible.length} of ${products.length} products`;
+}
+
+function buildFilters() {
+  const box = document.querySelector('#filters');
+  const search = document.querySelector('#search-box');
+  const names = ['All', ...new Set(products.map((product) => product.category))];
+
+  names.forEach((name) => {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'chip';
+    chip.textContent = name;
+    chip.setAttribute('aria-pressed', String(name === activeCategory));
+    chip.addEventListener('click', () => {
+      activeCategory = name;
+      box.querySelectorAll('.chip').forEach((other) => {
+        other.setAttribute('aria-pressed', String(other.textContent === name));
+      });
+      renderGrid();
+    });
+    box.append(chip);
+  });
+
+  search.addEventListener('input', () => {
+    searchText = search.value.trim().toLowerCase();
+    renderGrid();
+  });
+}
+
+/* ===== Product details dialog ===== */
+function setupDialog() {
+  const dialog = document.querySelector('#detail-dialog');
+  document.querySelector('#detail-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) { dialog.close(); } // click on the dark backdrop
+  });
+  document.querySelector('#detail-add').addEventListener('click', () => {
+    if (currentProduct !== null) { addToBag(currentProduct); }
+    dialog.close();
+  });
+}
+
+function openDetails(product) {
+  currentProduct = product;
+  document.querySelector('#detail-title').textContent = product.name;
+  const image = document.querySelector('#detail-img');
+  image.src = product.image;
+  image.alt = product.alt;
+  document.querySelector('#detail-meta').textContent = `${product.category} | Shade: ${product.shade} | Size: ${product.size}`;
+  document.querySelector('#detail-desc').textContent = product.description;
+  document.querySelector('#detail-price').textContent = money(product.price);
+  document.querySelector('#detail-dialog').showModal();
+}
+
+/* ===== Demo shopping bag (reduce for the total) ===== */
+function addToBag(product) {
+  const line = bag.find((item) => item.id === product.id);
+  if (line === undefined) {
+    bag.push({ id: product.id, name: product.name, price: product.price, qty: 1 });
+  } else {
+    line.qty += 1;
+  }
+  renderBag();
+}
+
+function renderBag() {
+  const list = document.querySelector('#bag-list');
+  const total = document.querySelector('#bag-total');
+  const link = document.querySelector('#bag-link');
+
+  list.replaceChildren(...bag.map((item) => {
+    const row = document.createElement('li');
+    row.textContent = `${item.qty} x ${item.name}: ${money(item.price * item.qty)}`;
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'icon-btn';
+    remove.textContent = 'Remove';
+    remove.addEventListener('click', () => {
+      bag = bag.filter((other) => other.id !== item.id);
+      renderBag();
+    });
+    row.append(remove);
+    return row;
+  }));
+
+  const sum = bag.reduce((running, item) => running + item.price * item.qty, 0);
+  const pieces = bag.reduce((running, item) => running + item.qty, 0);
+  total.textContent = bag.length === 0 ? 'Your bag is empty.' : `Demo total: ${money(sum)}`;
+  link.textContent = `Bag (${pieces})`;
+}
