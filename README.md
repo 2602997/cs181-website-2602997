@@ -55,7 +55,8 @@ W3C HTML validator result:
 
 ## Credits and AI disclosure
 
-PProduct photos: free stock photos from the sites allowed in the assignment (Unsplash, Pexels and Pixabay), used for the eight product images in `images/`:
+
+Product photos: free stock photos from the sites allowed in the assignment (Unsplash, Pexels and Pixabay), used for the eight product images in `images/`:
 
 | Product | Image file |
 |---|---|
@@ -72,5 +73,5 @@ I did not record the individual photographer names and photo page links when I d
 
 - The home page hero image (images/hero.svg) and the other .svg files in images/ are original illustrations created with the help of an AI assistant (Claude by Anthropic).
 - Fonts: Cormorant Garamond and Nunito Sans from Google Fonts.
-- The HTML, CSS and JavaScript were produced with the help of Claude (Anthropic) acting as a coding tutor. I added the files step by step, tested them and can explain the code. [ADD ANYTHING YOU CHANGED YOURSELF]
+- The HTML, CSS and JavaScript were produced with the help of Claude (Anthropic) acting as a coding tutor. I added the files step by step, tested them and can explain the code. I chose the store topic, picked and added the photos myself, and fixed the file organisation and image names.
 - All store text and product details are fictional.
