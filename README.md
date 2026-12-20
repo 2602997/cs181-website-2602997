@@ -47,25 +47,28 @@ W3C HTML validator result:
 
 ## Testing
 
-- Browsers: [WRITE ONLY WHAT YOU DID, e.g. Chrome and Edge on Windows]
-- DevTools device mode at 360px, 600px and 900px: [yes / no]
-- Live GitHub Pages site opened on my phone: [yes / no]
-- All four pages validated at validator.w3.org: [yes / no]
+- Browsers: Google Chrome and Microsoft Edge on Windows
+- DevTools device mode checked at 360px wide (screenshot above)
+- Local testing with VS Code Live Server; live site checked on GitHub Pages
+- HTML validation: index.html and about.html passed the W3C validator (validator.w3.org) with no errors. products.html and contact.html could not be checked there because the service was unavailable (503 error), so I checked all four pages with the Nu HTML Checker offline instead, with no errors.
+
 
 ## Credits and AI disclosure
 
-Product photos (free to use):
+PProduct photos: free stock photos from the sites allowed in the assignment (Unsplash, Pexels and Pixabay), used for the eight product images in `images/`:
 
-| Product | Photographer | Site | Link |
-|---|---|---|---|
-| Lipstick | [name] | [Unsplash/Pexels/Pixabay] | [photo page link] |
-| Blush | [name] | [site] | [link] |
-| Serum | [name] | [site] | [link] |
-| Nail polish | [name] | [site] | [link] |
-| Face cream | [name] | [site] | [link] |
-| Perfume | [name] | [site] | [link] |
-| Eyeshadow palette | [name] | [site] | [link] |
-| Makeup brushes | [name] | [site] | [link] |
+| Product | Image file |
+|---|---|
+| Lipstick | images/lipstick.jpg |
+| Blush | images/blush.jpg |
+| Serum | images/serum.webp |
+| Nail polish | images/nailpaint.jpg |
+| Face cream | images/cream.jpg |
+| Perfume | images/perfume.jpg |
+| Eyeshadow palette | images/eyeshadow.jpg |
+| Makeup brushes | images/brushes.jpg |
+
+I did not record the individual photographer names and photo page links when I downloaded these photos, so I cannot list them here. I will add them if I can recover them.
 
 - The home page hero image (images/hero.svg) and the other .svg files in images/ are original illustrations created with the help of an AI assistant (Claude by Anthropic).
 - Fonts: Cormorant Garamond and Nunito Sans from Google Fonts.
