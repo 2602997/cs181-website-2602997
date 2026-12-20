@@ -18,17 +18,17 @@ Visitors can explore product categories, search the catalog and view product det
 
 | Feature | Course week |
 |---|---|
-| Four linked pages with shared navigation, semantic HTML, lists and tables | Week [__] |
-| Labeled enquiry form with JavaScript validation (no alert) | Week [__] |
-| External stylesheet, selectors, box model, LVHA link states | Week [__] |
-| Flexbox navigation and CSS Grid product layout | Week [__] |
-| Mobile-first media queries (600px and 900px) and sticky header | Week [__] |
-| Mobile menu using classList.toggle | Week [__] |
-| Products loaded with fetch, async/await and try/catch from data/items.json | Week [__] |
-| Cards built with createElement and textContent; search and category filter using filter | Week [__] |
-| Product details dialog and demo shopping bag (reduce for the total) | Week [__] |
+| Four linked pages with shared navigation, semantic HTML, lists and tables | Week 9 |
+| Labeled enquiry form (HTML form) with JavaScript validation (no alert) | Weeks 9 and 12 |
+| External stylesheet, selectors, box model, LVHA link states | Week 10 |
+| Flexbox navigation and CSS Grid product layout | Week 11 |
+| Mobile-first media queries (600px and 900px) and sticky header | Week 11 |
+| Mobile menu using classList.toggle | Week 13 |
+| Products loaded with fetch, async/await and try/catch from data/items.json | Weeks 12 and 13 |
+| Cards built with createElement and textContent; search and category filter using filter | Weeks 12 and 13 |
+| Product details dialog and demo shopping bag (reduce for the total) | Weeks 12 and 13 |
 | Dark mode saved with localStorage | Week 13 |
-| Footer year and back-to-top button (BOM) | Week [__] |
+| Footer year and back-to-top button (BOM) | Week 13 |
 | Deployed on GitHub Pages | Week 9 |
 
 ## Screenshots
